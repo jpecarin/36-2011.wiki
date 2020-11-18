@@ -21,10 +21,10 @@ Cadets who have been trained may practice military decorum rules IAW Holm Center
 > 1.8.1. Arnold Air Society (AAS) and cadet booster clubs. These activities are not considered PMT. Since AAS and Silver Wings (SW) have a connection to AFROTC, Detachment Commanders (Det/CCs) must report to AFROTC/CC, through their respective regions, any issues of maltraining, maltreatment, hazing, academic integrity violations, unprofessional relations, and any other unacceptable conduct, actions, or circumstances inappropriate for cadets IAW AETCI 36-2909 and AFMAN 36-2032.
 > 1.8.2. Cadets can participate as private citizens in university, community, or civilian-sponsored events provided they do not wear a uniform or create the appearance of representing AFROTC (except for AAS and non-cadet wing honor/color guards). Cadets who participate do so voluntarily with the understanding that the activity is not sponsored by AFROTC, is not PMT, and injuries could result in loss of AFROTC status and benefits. Reference Chapter 10 for the definition of PMT events.
 > 1.8.3. FT Preparation. FT preparation is designed to teach specific skills and knowledge from Holm Center T-203. Activities/exercises with the intention of simulating the stresses of the FT environment/experience are expressly prohibited. Prohibitions in the context of FT preparation activities include, but are not limited to:
-> > 1.8.3.1. Direct individual feedback with raised voices.
-> > 1.8.3.2. Using a merit/demerit system. AETC Form 341, Excellence/Discrepancy Report, may be used as a visual aid for instructional purposes only.
-> > 1.8.3.3. Any form of physical discipline.
-> > 1.8.3.4. Actions including but not limited to sleep deprivation, uniform “superman” (quickly change uniforms) drills, performing time compressed activities (eating), etc.
+``> > 1.8.3.1. Direct individual feedback with raised voices.
+``> > 1.8.3.2. Using a merit/demerit system. AETC Form 341, Excellence/Discrepancy Report, may be used as a visual aid for instructional purposes only.
+``> > 1.8.3.3. Any form of physical discipline.
+``> > 1.8.3.4. Actions including but not limited to sleep deprivation, uniform “superman” (quickly change uniforms) drills, performing time compressed activities (eating), etc.
 
 # Section 2 – Roles and Responsibilities
 
