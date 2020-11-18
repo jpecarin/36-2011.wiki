@@ -11,7 +11,11 @@ RELEASABILITY:	There are no releasability restrictions on this publication.
 OPR:  AFROTC/DO, RR	Certified by: AFROTC/CC (Col Christopher L. Bennett)
 
 Supersedes:  AFROTCI 36-2011, 22 June 2018;	Pages:  150
+
 ----
+
 This instruction implements Air Force Policy Directive (AFPD) 36-20, Accession of Air Force Military Personnel. It establishes the life cycle for cadets from initial contact through commissioning or disenrollment. This instruction requires collecting and maintaining information protected by the Privacy Act of 1974. The authorities to collect and maintain the records prescribed in this publication are 10 U.S.C. 2103-2107, 2110, and 8013. System of Records Notices F036 Air Education and Training Command (AETC) I, Cadet Records, and F036 AETC J, Four-Year Reserve Officer Training Corps (AFROTC) Scholarship Program Files, apply. Certifying and Approving authorities of implementing publications must ensure that local guidance does not conflict with nor is less restrictive than guidance contained within this publication. Ensure that all records created as a result of processes prescribed in this publication are maintained in accordance with Air Force Manual (AFMAN) 33-363, Management of Records, and disposed of in accordance with the Air Force Records Information Management System (AFRIMS) Records Disposition Schedule (RDS). Refer recommended changes and/or corrections to this publication to the Office of Primary Responsibility (OPR) using the AF Form 847, Recommendation for Change of Publication, through your chain of command. The OPR has the authority to waive requirements as identified in this publication. This instruction applies to AFROTC Headquarters, Regions, and Detachments. The use of the name or mark of any specific manufacturer, commercial product, commodity, or service in this publication does not imply endorsement by the Air Force.
-SUMMARY OF CHANGES
+
+=== SUMMARY OF CHANGES ===
+
 This document has been substantially revised and was streamlined in order to remove excess process and directive information and to align with the AFROTC Commander’s intent. The document should be reviewed in its entirety.
