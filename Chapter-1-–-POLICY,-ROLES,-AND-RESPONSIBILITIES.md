@@ -1,8 +1,8 @@
 # Section 1 – Policy
 ## 1.1. General. 
 The Air Force Reserve Officer Training Corps (AFROTC) program educates, trains, and motivates cadets for Department of the Air Force (DAF) commissioned service (required by U.S.C. Title 10). This instruction provides guidance for AFROTC staff, regions, and detachments to execute the AFROTC mission.
-* 1.1.1. Cadre and staff must conduct education and training in a professional and mutually respectful environment free of harassment, discrimination, hazing, and any other unacceptable conduct, actions, or circumstances inappropriate for cadets IAW AFMAN 36-2032 and AETCI 36-2909.
-* 1.1.2. The AFROTC Commander (AFROTC/CC) will take action against any violations of the above standards.
++ 1.1.1. Cadre and staff must conduct education and training in a professional and mutually respectful environment free of harassment, discrimination, hazing, and any other unacceptable conduct, actions, or circumstances inappropriate for cadets IAW AFMAN 36-2032 and AETCI 36-2909.
+- 1.1.2. The AFROTC Commander (AFROTC/CC) will take action against any violations of the above standards.
 ## 1.2. Professional Relations. 
 Cadre will abide by Department of Defense (DoD) Instruction (DoDI) 1304.33, Protecting Against Inappropriate Relations During Recruiting and Entry Level Training; Air Force Instruction (AFI) 36-2909, Professional and Unprofessional Relationships; AETCI 36-2909, Recruiting, Education, and Training Standards of Conduct; and AFI 36-2909_HOLMCENTERGM2020-01. Any discrepancy between guidance in the DODI guidance and AETCI guidance and Holm Center Supplement will be resolved by following the AETCI and Holm Center Supplement. Unprofessional relationships are those interpersonal relationships that erode good order, discipline, respect for authority, unit cohesion, and mission accomplishment.
 ## 1.3. Recruit, Recruiter, Trainer, and Trainee. 
