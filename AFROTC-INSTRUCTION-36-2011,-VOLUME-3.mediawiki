@@ -19,3 +19,280 @@ This instruction implements Air Force Policy Directive (AFPD) 36-20, Accession o
 === SUMMARY OF CHANGES ===
 
 This document has been substantially revised and was streamlined in order to remove excess process and directive information and to align with the AFROTC Commander’s intent. The document should be reviewed in its entirety.
+
+----
+
+==CHAPTER 1 – POLICY, ROLES, AND RESPONSIBILITIES ==
+==Section 1 – Policy==
+===1.1. General ===
+===1.2. Professional Relations ===
+===1.3. Recruit, Recruiter, Trainer, and Trainee ===
+===1.4. Cadets and Applicants ===
+===1.5. Cadet Relations with Subordinates ===
+===1.6. Fund Raising Events ===
+===1.7. Military Decorum ===
+===1.8. Prohibitions ===
+==Section 2 – Roles and Responsibilities==
+===1.9. AFROTC Commander (AFROTC/CC) ===
+===1.10. AFROTC Director of Operations (AFROTC/DO) ===
+===1.11. AFROTC Registrar (AFROTC/RR) ===
+===1.12. Region Commander (Region/CC) ===
+===1.13. Detachment Commander (Det/CC) ===
+==CHAPTER 2 – RECRUITING ==
+===2.1. General Information ===
+==Section 1 – Roles and Responsibilities==
+===2.2. Recruiting Branch (AFROTC/RRR) ===
+===2.3. National Call Center (RRRN) ===
+===2.4. Targeted Recruiting Section (RRRT) ===
+===2.5. Advertising Section (RRRM) ===
+===2.6. AFROTC/Recruiting Working Group ===
+===2.7. Gold Bar Diversity Recruiters (GBR) ===
+===2.8. Recruiting Officers (RO) ===
+==Section 2 – Recruiting Operations==
+===2.9. Lead Management ===
+===2.10. Recruiting O&M Funds ===
+===2.11. Recruiting Advertising & Promotion (A&P) Funds ===
+===2.12. Funding Restrictions ===
+===2.13. Center of Influence (COI) Events ===
+===2.14. Printing Sources ===
+===2.15. Travel and Temporary Duty (TDY) Management ===
+CHAPTER 3 – ENROLLMENT ===
+==Section 1 – Enrollment Requirements==
+===3.1. General Information ===
+===3.2. Liability and Insurance ===
+==== Figure 3.1. AFROTC Student Life Cycle ====
+===3.3. Participating Student ===
+===3.4. Applicants ===
+===3.5. Cadets ===
+===3.6. Pursing Cadet ===
+===3.7. Family Member Prohibition ===
+===3.8. Non-US Citizens ===
+Figure===3.2. Citizenship Statement of Understanding ===
+===3.9. Cadet Classifications ===
+Table 3.1. Cadet Classifications ===
+===3.10. Abbreviated Programs ===
+===3.11. Substance Abuse and Drug Demand Reduction Policy ===
+Section 2 – Application Procedures
+===3.12. Applicant Actions ===
+Table ===3.2. Age Requirements ===
+===3.13. Detachment Actions ===
+===3.14. Waiver of Disenrollment from Previous Officer Training ===
+===3.15. GMC/POC Accreditation ===
+Table===3.3. GMC/POC Accreditation ===
+CHAPTER 4 – SCHOLARSHIPS ===
+===4.1. General Information ===
+===4.2. Scholarship Programs, Types, and Categories===
+Table===4.1. Scholarship Types ===
+Table===4.2. Scholarship Categories ===
+===4.3. Scholarship Eligibility and Activation ===
+Table===4.3. Scholarship Eligibility and Activation Requirements ===
+Table===4.4. FA Requirements for Scholarship Nominations & Activations ===
+Table===4.5. Scholarship Terms of Entitlement ===
+===4.4. Scholarship Entitlements ===
+===4.5. Additional Terms of Entitlement ===
+===4.6. Science, Technology, Engineering, and Math (STEM) and Foreign Language 
+===       Requirements ===
+===4.7. High School Scholarship Program (HSSP) ===
+===4.8. The In-College Scholarship Program (ICSP) ===
+===4.9. Scholarship Suspension ===
+Figure===4.1. Scholarship Suspension ===
+===4.10. Scholarship Temporary Inactivation ===
+Figure===4.2. Scholarship Temporary Inactivation ===
+===4.11. Scholarship Suspension ===
+Figure===4.3. Scholarship Termination ===
+===4.12. Scholarship Withdrawal ….===
+===4.13. Authorized Tuition and Fee Entitlements ===
+Figure===4.4. Authorized Reimbursement ===
+Figure===4.5. Unauthorized Reimbursement ===
+===4.14. Payment or Termination of Scholarship Entitlements ===
+===4.15. Scholarship Cost Entry into WINGS ===
+===4.16. Invoices ===
+Figure===4.6. Commander’s Certification ===
+CHAPTER 5 – STANDARDS ===
+===5.1. Academic Retention Standards ===
+Table===5.1. Minimum GPA and Enrollment Status Requirements ===
+===5.2. Military Retention Standards ===
+===5.3. FA, Body Mass Index (BMI), and Body Fat Standards ===
+===5.4. Air Force Officer Qualifying Test (AFOQT) Requirements ===
+Table===5.2. Minimum ECL/OPI Scores ===
+===5.5. Date of Commission (DOC) Changes ===
+===5.6. Academic Major Changes ===
+===5.7. EA/Category ===
+===5.8. Conditional Event (CE) ===
+===5.9. Probation ===
+Table===5.3. Academic Conditional Event ===
+Table===5.4. Military Conditional Event ===
+CHAPTER 6 – CIVIL INVOLVEMENTS (CI) ===
+===6.1. General ===
+===6.2. Reportable Involvement ===
+===6.3. Timeline ===
+===6.4. Cadet Statements ===
+===6.5. Corroboration ===
+===6.6. Adjudication ===
+Table===6.1. CI Waiver Authorities ===
+===6.7. Post Adjudication Actions ===
+CHAPTER 7 – CADET ACTIONS ===
+===7.1. General Information ===
+===7.2. Detachment Non-Commissioned Officer (NCO) ===
+===7.3. Commander Retention Review (CRR) ===
+===7.4. Waivers ===
+===7.5. Period of Non-Attendance (PNA) ===
+===7.6. Transfer of AFROTC Cadets ===
+CHAPTER 8 – MEDICAL ===
+===8.1. General Information ===
+===8.2. Detachment Responsibilities ===
+===8.3. Validity Periods ===
+===8.4. Rated Physicals ===
+===8.5. Medical Waiver Requests ===
+===8.6. Medical Recheck Status (MRS) (Contracted Cadets only) ===
+===8.7. Change in Medical Status (Non-Contact Cadets) ===
+===8.8. Upgrading Medical Examinations ===
+===8.9. Pregnancy ===
+CHAPTER 9 – EDUCATION ===
+===9.1. General Information ===
+===9.2. Education Officer (EO) ===
+===9.3. AS Courses ===
+===9.4. Academic Instructor Course (AIC) ===
+===9.5. Course Catalogs ===
+===9.6. Curriculum ===
+===9.7. Lesson Objectives ===
+===9.8. Grades ===
+===9.9. GPA Standards ===
+===9.10. Syllabus ===
+===9.11. Cadet Counseling ===
+===9.12. Term Counseling ===
+===9.13. Cadre Training ===
+===9.14. EOT Survey/Critique Program ===
+===9.15. Academic Records ===
+===9.16. University Academic Records ===
+===9.17. Cross-Town and Detachment Websites ===
+===9.18. Academic Degree Accreditation Requirements ===
+CHAPTER 10 – TRAINING ===
+===.1. General Information ===
+===.2. Detachment Operations Flight Commander (OFC) ===
+===.3. Practical Military Training ===
+===.4. Non-PMT Activities ===
+===.5. Leadership Laboratory (LLAB) ===
+===.6. Physical Training (PT) ===
+===.7. Organization ===
+===.8. Field Training (FT) ===
+===.9. Professional Development Training (PDT) ===
+CHAPTER 11 – ENLISTMENT ===
+===.1. General Information ===
+===.2. Authority ===
+===.3. Eligibility to Enlist ===
+===.4. Enlistment Processing ===
+===.5. Effective Date of Enlistment ===
+===.6. Eligible ECP Selectees (ASCP, POC-ERP, and SOAR) ===
+===.7. Ineligible ECP Selectees ===
+===.8. AF Form 1056, Air Force Reserve Officer Training Corps (AFROTC)
+===         Contract ===
+===.9. Enlistment ===
+===.10. Reserve ID Card ===
+===.11. Members of the Reserve Forces ===
+===.12. Erroneous Enlistment ===
+===.13. Fraudulent Enlistment ===
+===.14. Administrative Error ===
+CHAPTER 12 – POC SELECTION PROCESS ===
+===.1. General Information ===
+===.2. Purpose ===
+===.3. Selection Boards ===
+===.4. PSP Nomination Period ===
+===.5. Nurse Non-Line Selection Board ===
+===.6. PSP Criteria ===
+Table===.1. PSP Order of Merit (OM) Factors ===
+===.7. Notification to Detachments ===
+===.8. Cadet Not Receiving an EA during PSP ===
+===.9. Out-of-Cycle (OOC) EA Process ===
+CHAPTER 13 – SECURITY CLEARANCE ===
+===.1. General Information ===
+===.2. Submission Timeline ===
+===.3. Responsibilities ===
+===.4. Completing Investigation Requests ===
+===.5. Tracking ===
+===.6. Inquiries ===
+===.7. Investigations for Prior-Service ===
+===.8. Security Clearances ===
+CHAPTER 14 – CATEGORIZATION ===
+===.1. General Information ===
+===.2. US Space Force 13S Officer Board ===
+Table===.1. Space Operations Officer Order of Merit ===
+===.3. Rated Categorization Board ===
+Table===.2. Minimum AFOQT Scores (non-waivable for rated duty) ===
+Table===.3. Rated Order of Merit ===
+===.4. Non-Rated Line of the Air Force (LAF) Classification and Accession ===
+===.5. Non-Line and Battlefield Airmen Selection Process ===
+===.6. Medical ===
+===.7. Personnel Reliability Assurance Program (PRAP) ===
+===.8. AFIT-Sponsored Fellowships, Scholarships, and Grants ===
+===.9. Educational Delays ===
+===.10. Administrative Delays ===
+CHAPTER 15 – RECOGNITION ===
+===.1. General Information ===
+===.2. DG Program ===
+===.3. Awards and Decorations Program ===
+===.4. Valor Awards ===
+===.5. FT Awards ===
+Tabl1===.1. Field Training Cadet Awards ===
+===.6. Detachment-Level Cadet Awards ===
+Table===.2. Detachment-Level Cadet Awards ===
+===.7. Annual Detachment Award Categories (Team) ===
+===.8. Organization Sponsored Awards ===
+CHAPTER 16 – DISENROLLMENT ===
+===.1. General Information ===
+===.2. Authority ===
+===.3. Purpose ===
+===.4. Types of Disenrollment ===
+===.5. Administrative Release ===
+===.6. Disenrollment Investigation ===
+===.7. Disenrollment Procedures ===
+===.8. Personal Appearance ===
+===.9. The Report of Investigation (ROI) ===
+===.10. Detachment Actions after AFROTC Decision ===
+===.11. Termination of AFROTC Scholarship Recoupment of Prior Disenrolled 
+===           Cadets ===
+===.12. Termination of AFROTC Scholarship Recoupment for Reenlisted/Contracted 
+===           Cadets ===
+===.13. Rescind Call to EAD for Reenlisted Cadet ===
+===.14. Appealing the Disenrollment ===
+===.15. Release of Cadet Records ===
+CHAPTER 17 – COMMISSIONING ===1
+===.1. General ===1
+===.2. Program Completion ===1
+===.3. Commissioning Actions ===2
+===.4. Detachment Post-Commissioning Actions ===4
+===.5. Commissioning at Location Other Than Detachment ===5
+===.6. Mock Commissioning ===5
+===.7. Fraudulent and Erroneous Commissions and Administrative Errors ===5
+===.8. Post-Commissioning Responsibilities ===6
+===.9. Air Force Appointment of AFROTC Graduates from another Service ===6
+CHAPTER 18 – ENLISTED COMMISSIONING PROGRAMS ===8
+===.1. General Information ===8
+===.2. Active Duty Status ===8
+===.3. Detachment Responsibilities ===9
+===.4. In-Processing ===0
+===.5. Tuition Guidance ===0
+===.6. SL ECP and NECP Removal ===1
+===.7. SL ECP Classification ===1
+===.8. Graduation Guidance ===1
+===.9. Commissioning Guidance ===1
+Attachment 1, Glossary of References and Supporting Information ===3
+Attachment 2, Scholarship Program Statement of Understanding ===2
+Attachment 3, Academic Plan for Foreign Language or Technical Requirement for 
+===           Non-Technical Scholarship Cadets ===3
+Attachment 4, Secretary of the Air Force (SAF)-Approved 5-Year Majors ===4
+Attachment 5, Drug Demand Reduction Program MOU ===5
+Attachment 6, AF Form 1056 – Instructions and Change Pages ===6
+Attachment 7, Non-Line Position Consideration Memorandum ===9
+Attachment 8, Degree Certification Letter ===0
+Attachment 9, Security Clearance Statement of Understanding ===1
+Attachment 10, AFROTC Cadet Nursing SL ECP/NECP Commissioning Process ===2
+Attachment 11, Memorandum of Appointment ===3
+Attachment 12, Commissioning Reserve Appointment Order ===4
+Attachment 13, Source of Commissioning Codes ===5
+Attachment 14, Commissioning Memorandum of Instruction ===6
+Attachment 15, Health Insurance Statement ===9
+Attachment 16, Cross-Commissioning Release Request ===0
+Attachment 17, Cadet Counseling Table ===1
+Attachment 18, Scholarship Recoupment Action Termination Request ===3
+Attachment 19, Request to Rescind Involuntary Call to Extended Active Duty ===4
