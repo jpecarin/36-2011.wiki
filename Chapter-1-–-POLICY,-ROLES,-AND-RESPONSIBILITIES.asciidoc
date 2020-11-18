@@ -1,5 +1,7 @@
 = Section 1 – Policy
+
 == 1.1. General. 
+
 The Air Force Reserve Officer Training Corps (AFROTC) program educates, trains, and motivates cadets for Department of the Air Force (DAF) commissioned service (required by U.S.C. Title 10). This instruction provides guidance for AFROTC staff, regions, and detachments to execute the AFROTC mission.
 === 1.1.1. Cadre and staff must conduct education and training in a professional and mutually respectful environment free of harassment, discrimination, hazing, and any other unacceptable conduct, actions, or circumstances inappropriate for cadets IAW AFMAN 36-2032 and AETCI 36-2909.
 - 1.1.2. The AFROTC Commander (AFROTC/CC) will take action against any violations of the above standards.
