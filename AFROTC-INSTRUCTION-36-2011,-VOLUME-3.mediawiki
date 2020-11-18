@@ -22,6 +22,8 @@ This document has been substantially revised and was streamlined in order to rem
 
 ----
 
+=== TABLE OF CONTENTS ===
+
 :CHAPTER 1 – POLICY, ROLES, AND RESPONSIBILITIES 
 :Section 1 – Policy
 ::1.1. General 
