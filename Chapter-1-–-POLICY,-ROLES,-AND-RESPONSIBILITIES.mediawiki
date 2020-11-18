@@ -36,24 +36,29 @@ Cadets who have been trained may practice military decorum rules IAW Holm Center
 
 == 1.9. AFROTC Commander (AFROTC/CC). ==
 Commanders hold the authority and responsibility to act and to lead their unit to accomplish the mission.
+
 : 1.9.1. May disenroll any contract cadet at any time with or without cause (Authority: 10 United States Code (U.S.C.), Section 2105, DODI 1215.08, Senior Reserve Officers’ Training Corps (ROTC) Programs, and AFI 36- 2011, AFROTC Program.
 : 1.9.2. Directs implementation of AFROTC programs.
 : 1.9.3. Initiates actions to establish Field Training Unit (FTU) and manage host-installation support agreements IAW AFMAN 36-2302, Military Recruiting and Accessions.
-## 1.10. AFROTC Director of Operations (AFROTC/DO).
+== 1.10. AFROTC Director of Operations (AFROTC/DO). ==
+
 : 1.10.1. Establishes and executes policies and procedures governing cadet field training, Professional Development Training (PDT), awards, and logistical support.
 : 1.10.2. Provides oversight and maintains overall responsibility for the FT program, to include, determines and assigns region staff requirements, produces annual guidance, and conducts planning and review processes.
 : 1.10.3. Develops comprehensive PDT strategy to progress cadets from academic experience to operational application and understanding.
 : 1.10.4. Manages centralized logistics support for Detachments and Regions, field training contracts, and develops cadet awards program.
 : 1.10.5. Collaborates with Standardization and Evaluation to validate the effectiveness of cadet training.
 : 1.10.6. Partners with Holm Center Academic Affairs to align curriculum with AFROTC program objectives.
-## 1.11. AFROTC Registrar (AFROTC/RR). 
+
+== 1.11. AFROTC Registrar (AFROTC/RR). ==
+
 : 1.11.1. Establishes and executes policies and procedures governing AFROTC accessions.
 : 1.11.2. Manages the Professional Officer Course (POC) Selection Process (PSP) and Air Force Specialty Code (AFSC) categorization process.
 : 1.11.3. Establishes procedures and policies that govern scholarship programs.
 : 1.11.4. Manages procedures, policies, and selection boards for Enlisted Commissioning Programs (ECPs).
 : 1.11.5. Manages accession requirements, to include eligibility, enlistment, commissioning, and disenrollment.
 : 1.11.6. Provides strategic direction and guidance for the AFROTC recruiting mission.
-## 1.12. Region Commander (Region/CC). 
+
+== 1.12. Region Commander (Region/CC). ==
 Commanders hold the authority and responsibility to act and to lead their unit to accomplish the mission.
 
 : 1.12.1. Executes tasks and ensures adherence to policies, procedures, and guidance in their region.
@@ -64,7 +69,6 @@ Commanders hold the authority and responsibility to act and to lead their unit t
 : 1.12.6. Manages FT staff assignments based on AFROTC/DO guidance.
 
 == 1.13. Detachment Commander (Det/CC). ==
-
 Commanders hold the authority and responsibility to act and to lead their detachments to accomplish the mission.
 
 : 1.13.1. May drop (“det-drop”) any non-contract cadet at any time, with valid basis.
