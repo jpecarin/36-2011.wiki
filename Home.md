@@ -2,12 +2,12 @@
 ## 7.1. General Information. 
 The OPR for this chapter is AFROTC/RR.
 ## 7.2. Detachment Non-Commissioned Officer (NCO):
-### 7.2.1. Manages cadet life-cycle personnel actions to include medical, physical, enlistment, categorization, waiver processing, disenrollment, and commissioning.
-### 7.2.2. Manages personnel records for cadre, Air Force Institute of Technology (AFIT), SL ECP and NECP students.
-### 7.2.3. Accomplishes unit support administration.
-### 7.2.4. Gains SL ECP and NECP students into WINGS and accomplishes appropriate administrative actions.
-### 7.2.5. Monitors and updates cadet pay and scholarship actions.
-### 7.2.6. Manages publications and forms, GPC, and information technology (IT) resources.
+1. 7.2.1. Manages cadet life-cycle personnel actions to include medical, physical, enlistment, categorization, waiver processing, disenrollment, and commissioning.
+1. 7.2.2. Manages personnel records for cadre, Air Force Institute of Technology (AFIT), SL ECP and NECP students.
+1. 7.2.3. Accomplishes unit support administration.
+1. 7.2.4. Gains SL ECP and NECP students into WINGS and accomplishes appropriate administrative actions.
+1. 7.2.5. Monitors and updates cadet pay and scholarship actions.
+1. 7.2.6. Manages publications and forms, GPC, and information technology (IT) resources.
 ## 7.3. Commander Retention Review (CRR). 
 A CRR is the Det/CC’s preliminary examination of a cadet’s failure(s) to maintain standards. Det/CCs may forego a CRR altogether and initiate disenrollment actions IAW Chapter 16, should the situation dictate. Det/CCs will collect known information regarding the cadet’s situation and coordinate findings and recommendation with the Region/CC, who will in turn determine whether the CRR will result in retention, probation, or disenrollment action.
 
