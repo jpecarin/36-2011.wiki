@@ -11,10 +11,14 @@ Leads recruiting efforts on a strategic level for AFROTC. AFROTC/RRR:
 :2.2.6. Provides detailed market analysis, including top high schools, to each RO.
 :2.2.7. Provides initial recruiter training for newly assigned RDAs, GBRs and cadre in coordination with AFROTC/CCT.
 :2.2.8. Provides functional area expertise for staff visits and AFROTC inspection teams.
-=2.3. National Call Center (RRRN). Provides accurate and timely information to multi-media national inquiries. Manages the AFROTC.com website.
-=2.4. Targeted Recruiting Section (RRRT). Develops recruiting strategies through market research and guidance from Air Force leadership. Coordinates with Air Force agencies to determine target markets, including those based on diversity, skills, education or other goals. Obtains American College Test (ACT) and Scholastic Aptitude Test (SAT) results to identify quality prospects.
-=2.5. Advertising Section (RRRM). Oversees AFROTC marketing and advertising efforts. Develops print and multi-media ads, software, video and policy. Reviews locally developed ads and print media annually. Maintains and approves special promotional items (SPIs) and A&P funds to provide AFROTC recruiting materials.
-=2.6. Regional Director of Admissions (RDA). Leads recruiting efforts within their regions:
+=2.3. National Call Center (RRRN). =
+Provides accurate and timely information to multi-media national inquiries. Manages the AFROTC.com website.
+=2.4. Targeted Recruiting Section (RRRT). =
+Develops recruiting strategies through market research and guidance from Air Force leadership. Coordinates with Air Force agencies to determine target markets, including those based on diversity, skills, education or other goals. Obtains American College Test (ACT) and Scholastic Aptitude Test (SAT) results to identify quality prospects.
+=2.5. Advertising Section (RRRM). =
+Oversees AFROTC marketing and advertising efforts. Develops print and multi-media ads, software, video and policy. Reviews locally developed ads and print media annually. Maintains and approves special promotional items (SPIs) and A&P funds to provide AFROTC recruiting materials.
+=2.6. Regional Director of Admissions (RDA). =
+Leads recruiting efforts within their regions:
 :2.6.1. Liaises with region detachments to support national AFROTC objectives.
 :2.6.2. Recruits students within their geographic area regardless of where the student chooses to attend AFROTC.
 :2.6.3. Ensures AFROTC participation at national and regional college fairs and conventions.
