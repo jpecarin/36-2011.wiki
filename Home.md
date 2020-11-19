@@ -4,4 +4,6 @@ Click to find [AFROTC 36-2011](https://github.com/jpecarin/36-2011/wiki/AFROTC-I
 
 Or scan through the pages at the right or below to index to the Chapter you want.
 
-[Chapter 1 - Policy, Roles and Responsibilities](https://github.com/jpecarin/36-2011/wiki/Chapter-1-%E2%80%93-POLICY,-ROLES,-AND-RESPONSIBILITIES)
+[CHAPTER 1 - Policy, Roles and Responsibilities](https://github.com/jpecarin/36-2011/wiki/Chapter-1-%E2%80%93-POLICY,-ROLES,-AND-RESPONSIBILITIES)
+
+[CHAPTER 7 - Cadet Actions](https://github.com/jpecarin/36-2011/wiki/CHAPTER-7-%E2%80%93-CADET-ACTIONS)
